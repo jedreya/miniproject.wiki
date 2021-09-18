@@ -4,3 +4,5 @@
 4. Set up camera/barcode reader to scan barcodes
 5. Use scanned information to call API
 6. Store user information under Profiles
+
+For information about issues, and choices made, please check README.md
